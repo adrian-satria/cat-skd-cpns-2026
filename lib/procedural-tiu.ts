@@ -143,7 +143,7 @@ export function generateProceduralMatrixQuestion(seedIndex: number): QuestionIte
   const row1Shapes = [shapes[1], shapes[2], shapes[0]];
   const row2Shapes = [shapes[2], shapes[0], shapes[1]];
 
-  const grid = [
+  const grid: Array<{ shape: "circle" | "triangle" | "square" | "empty"; dots: number }> = [
     ...row0Shapes.map((shape, c) => ({ shape, dots: startDots + c })),
     ...row1Shapes.map((shape, c) => ({ shape, dots: startDots + 1 + c })),
     ...row2Shapes.map((shape, c) => ({ shape, dots: startDots + 2 + c })),
