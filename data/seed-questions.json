@@ -1,0 +1,492 @@
+[
+  {
+    "id": "twk-2026-001",
+    "subtest": "TWK",
+    "category": "NASIONALISME",
+    "sourceType": "bank",
+    "stem": "Sebuah pemerintah daerah menyusun kebijakan bantuan alat pertanian modern untuk kelompok tani. Agar manfaatnya merata di wilayah pesisir, dataran rendah, dan perbukitan tanpa memicu kecemburuan sosial antarkelompok, dinas terkait membuka akses pendampingan teknis yang setara bagi seluruh kelompok tani terdaftar berdasarkan kebutuhan riil. Tindakan tersebut paling mencerminkan pengamalan nilai nasionalisme berupa...",
+    "explanation": "Nasionalisme diwujudkan melalui keadilan dan kesetaraan perlakuan dalam pelayanan publik agar persatuan tetap terjaga di tengah keberagaman kondisi wilayah.",
+    "options": [
+      {
+        "id": "opt-twk-001-a",
+        "label": "Mengutamakan kepentingan kelompok mayoritas agar program cepat terserap",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-001-b",
+        "label": "Menumbuhkan kesetaraan dan keadilan dalam pelayanan publik demi persatuan",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-twk-001-c",
+        "label": "Menyerahkan sepenuhnya distribusi bantuan kepada tokoh wilayah masing-masing",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-001-d",
+        "label": "Memprioritaskan wilayah dengan tingkat produktivitas tertinggi saja",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-001-e",
+        "label": "Menunda bantuan hingga seluruh kelompok memiliki kapasitas seragam",
+        "scoreValue": 0
+      }
+    ]
+  },
+  {
+    "id": "twk-2026-002",
+    "subtest": "TWK",
+    "category": "INTEGRITAS",
+    "sourceType": "bank",
+    "stem": "Seorang pejabat pengadaan menerima tawaran paket perjalanan dinas dan akomodasi dari salah satu calon penyedia jasa setelah proses evaluasi teknis berjalan. Meski tawaran tersebut dikemas sebagai bentuk silaturahmi tahunan, ia menolaknya secara tertulis dan melaporkannya ke unit pengendalian internal instansi. Sikap pejabat tersebut menunjukkan integritas karena...",
+    "explanation": "Integritas menuntut konsistensi sikap menolak gratifikasi atau fasilitas yang berpotensi menimbulkan konflik kepentingan dan memengaruhi independensi jabatan.",
+    "options": [
+      {
+        "id": "opt-twk-002-a",
+        "label": "Menghindari konflik kepentingan sejak awal agar independensi keputusan tetap terjaga",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-twk-002-b",
+        "label": "Menunggu hingga kontrak selesai ditandatangani sebelum menerima fasilitas",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-002-c",
+        "label": "Menerima fasilitas tersebut asalkan tidak memengaruhi nilai akhir tender",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-002-d",
+        "label": "Mengalihkan tawaran tersebut kepada rekan kerja di unit yang berbeda",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-002-e",
+        "label": "Menyimpan bukti tawaran tanpa melaporkannya agar tidak memicu keributan",
+        "scoreValue": 0
+      }
+    ]
+  },
+  {
+    "id": "twk-2026-003",
+    "subtest": "TWK",
+    "category": "BELA_NEGARA",
+    "sourceType": "bank",
+    "stem": "Di tengah maraknya disinformasi dan provokasi digital yang memecah belah warga saat agenda publik nasional, seorang aparatur sipil negara aktif menyusun infografis edukasi literasi digital berbasis data resmi dan membantu warga memverifikasi kebenaran informasi sebelum dibagikan. Peran tersebut merupakan wujud bela negara melalui...",
+    "explanation": "Bela negara tidak terbatas pada aspek militer; menjaga ketahanan informasi dan kesadaran berbangsa serta bernegara di ruang digital merupakan kontribusi nyata.",
+    "options": [
+      {
+        "id": "opt-twk-003-a",
+        "label": "Keterlibatan langsung dalam operasi pertahanan bersenjata",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-003-b",
+        "label": "Pembatasan akses komunikasi warga di ruang publik",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-003-c",
+        "label": "Kesadaran berbangsa dan bernegara melalui penguatan ketahanan informasi",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-twk-003-d",
+        "label": "Pengambilalihan kewenangan penegakan hukum di media sosial",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-003-e",
+        "label": "Pengabaian isu digital karena berada di luar jam kerja kantor",
+        "scoreValue": 0
+      }
+    ]
+  },
+  {
+    "id": "twk-2026-004",
+    "subtest": "TWK",
+    "category": "EMPAT_KONSENSUS",
+    "sourceType": "bank",
+    "stem": "Dalam merancang peraturan daerah tentang pengelolaan ruang terbuka hijau, tim penyusun memastikan aturan tersebut tetap menghormati hak ulayat masyarakat adat, menjaga keutuhan wilayah kesatuan, serta sejalan dengan prinsip keadilan sosial bagi seluruh rakyat Indonesia. Prinsip penyusunan aturan tersebut menunjukkan keselarasan antara...",
+    "explanation": "Pancasila, UUD NRI Tahun 1945, NKRI, dan Bhinneka Tunggal Ika saling menguatkan dalam menjaga persatuan sekaligus menghormati keberagaman dan keadilan sosial.",
+    "options": [
+      {
+        "id": "opt-twk-004-a",
+        "label": "Kedaulatan daerah otonom dengan penghapusan norma konstitusional",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-004-b",
+        "label": "Nilai Pancasila, UUD NRI Tahun 1945, NKRI, dan Bhinneka Tunggal Ika",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-twk-004-c",
+        "label": "Kepentingan ekonomi lokal dengan pengabaian hak masyarakat adat",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-004-d",
+        "label": "Kebijakan sektoral instansi dengan pembagian negara federal",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-004-e",
+        "label": "Aturan internal organisasi dengan pembatasan hak dasar warga",
+        "scoreValue": 0
+      }
+    ]
+  },
+  {
+    "id": "twk-2026-005",
+    "subtest": "TWK",
+    "category": "BAHASA_INDONESIA",
+    "sourceType": "bank",
+    "stem": "Perhatikan kalimat berikut: 'Dalam rangka meningkatkan efisiensi layanan publik, maka instansi melakukan digitalisasi antrean sejak awal bulan.' Perbaikan kalimat tersebut agar menjadi kalimat efektif sesuai kaidah Bahasa Indonesia adalah...",
+    "explanation": "Penggunaan frasa 'Dalam rangka...' diikuti kata hubung 'maka' membuat kalimat kehilangan subjek utama yang jelas. Menghilangkan 'maka' menjadikan kalimat efektif.",
+    "options": [
+      {
+        "id": "opt-twk-005-a",
+        "label": "Dalam rangka meningkatkan efisiensi layanan publik, instansi melakukan digitalisasi antrean sejak awal bulan.",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-twk-005-b",
+        "label": "Dalam rangka untuk meningkatkan efisiensi layanan publik, maka instansi melakukan digitalisasi antrean sejak awal bulan.",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-005-c",
+        "label": "Meningkatkan efisiensi layanan publik, maka instansi melakukan digitalisasi antrean sejak awal bulan.",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-005-d",
+        "label": "Dalam rangka meningkatkan efisiensi layanan publik, di mana instansi melakukan digitalisasi antrean sejak awal bulan.",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-005-e",
+        "label": "Karena meningkatkan efisiensi layanan publik, maka instansi melakukan digitalisasi antrean sejak awal bulan.",
+        "scoreValue": 0
+      }
+    ]
+  },
+  {
+    "id": "twk-2026-006",
+    "subtest": "TWK",
+    "category": "BAHASA_INDONESIA",
+    "sourceType": "bank",
+    "stem": "Sebuah laporan evaluasi program literasi menyebutkan bahwa jumlah pengunjung perpustakaan desa naik 40% setelah jam buka ditambah pada akhir pekan, namun rata-rata durasi membaca per kunjungan tetap 15 menit. Kesimpulan evaluatif yang paling tepat berdasarkan data tersebut adalah...",
+    "explanation": "Kenaikan jumlah kunjungan menunjukkan aksesibilitas membaik, tetapi durasi membaca yang stagnan menandakan perlunya program pendalaman aktivitas membaca.",
+    "options": [
+      {
+        "id": "opt-twk-006-a",
+        "label": "Penambahan jam buka berhasil meningkatkan akses kunjungan, tetapi belum diikuti strategi pendalaman aktivitas membaca",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-twk-006-b",
+        "label": "Program penambahan jam buka gagal total karena tidak mengubah kebiasaan membaca warga",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-006-c",
+        "label": "Durasi membaca 15 menit membuktikan warga desa tidak berminat pada buku cetak",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-006-d",
+        "label": "Kenaikan pengunjung sebesar 40% disebabkan oleh penurunan jumlah penduduk desa",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-twk-006-e",
+        "label": "Layanan perpustakaan desa tidak lagi relevan pada era informasi digital",
+        "scoreValue": 0
+      }
+    ]
+  },
+  {
+    "id": "tiu-2026-001",
+    "subtest": "TIU",
+    "category": "PENALARAN_INDUKTIF",
+    "sourceType": "bank",
+    "stem": "Pada empat puskesmas yang menerapkan sistem pendaftaran daring terintegrasi, waktu tunggu pasien di loket turun rata-rata 35% dalam dua bulan pertama. Namun, di satu puskesmas yang jaringan internetnya sering terputus pada jam sibuk, penurunan waktu tunggu hanya 8% dan antrean manual masih sering terjadi. Berdasarkan informasi tersebut, kesimpulan yang paling berpeluang benar adalah...",
+    "explanation": "Penalaran induktif menarik generalisasi paling kuat dari pola pengamatan: kendala jaringan internet menghambat optimalisasi penurunan waktu tunggu pendaftaran daring.",
+    "options": [
+      {
+        "id": "opt-tiu-001-a",
+        "label": "Sistem pendaftaran daring selalu gagal diterapkan di seluruh puskesmas",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-tiu-001-b",
+        "label": "Stabilitas infrastruktur jaringan memengaruhi optimalisasi dampak pendaftaran daring terhadap waktu tunggu",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-tiu-001-c",
+        "label": "Waktu tunggu pasien di puskesmas hanya ditentukan oleh jumlah loket fisik",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-tiu-001-d",
+        "label": "Seluruh puskesmas yang tidak memiliki jaringan internet stabil dilarang menggunakan layanan daring",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-tiu-001-e",
+        "label": "Penurunan waktu tunggu 35% pasti terjadi di semua fasilitas kesehatan tanpa syarat",
+        "scoreValue": 0
+      }
+    ]
+  },
+  {
+    "id": "tiu-2026-002",
+    "subtest": "TIU",
+    "category": "PENALARAN_ANALITIS",
+    "sourceType": "bank",
+    "stem": "Lima berkas permohonan (P, Q, R, S, T) diperiksa secara berurutan dari urutan ke-1 sampai ke-5 dengan ketentuan: Q diperiksa lebih awal daripada S tetapi setelah P; T diperiksa tepat sebelum R; P berada pada urutan ke-2. Jika S berada pada urutan ke-5, maka berkas yang diperiksa pada urutan ke-1 adalah...",
+    "explanation": "Urutan ke-2 adalah P. T tepat sebelum R sehingga pasangan (T, R) menempati posisi berurutan (3, 4) karena posisi 5 adalah S. Maka urutan ke-1 adalah Q.",
+    "options": [
+      {
+        "id": "opt-tiu-002-a",
+        "label": "P",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-tiu-002-b",
+        "label": "Q",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-tiu-002-c",
+        "label": "R",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-tiu-002-d",
+        "label": "T",
+        "scoreValue": 0
+      },
+      {
+        "id": "opt-tiu-002-e",
+        "label": "S",
+        "scoreValue": 0
+      }
+    ]
+  },
+  {
+    "id": "tkp-2026-001",
+    "subtest": "TKP",
+    "category": "PELAYANAN_PUBLIK",
+    "sourceType": "bank",
+    "stem": "Seorang warga datang menjelang jam istirahat pelayanan untuk mengurus perbaikan data kependudukan yang mendesak karena berkasnya dibutuhkan untuk keperluan administrasi rumah sakit. Sistem antrean hari itu sudah penuh, tetapi berkas pendukungnya lengkap. Sikap Anda adalah...",
+    "explanation": "Pelayanan publik yang berkualitas mengutamakan solusi tepat sasaran sesuai ketentuan layanan prioritas/darurat tanpa mengabaikan prosedur administrasi.",
+    "options": [
+      {
+        "id": "opt-tkp-001-a",
+        "label": "Meminta warga datang besok pagi karena kuota sistem sudah penuh",
+        "scoreValue": 1
+      },
+      {
+        "id": "opt-tkp-001-b",
+        "label": "Memeriksa kelengkapan berkasnya terlebih dahulu, menjelaskan prosedur, dan membantu memprosesnya sesuai ketentuan layanan darurat/prioritas agar kebutuhannya terpenuhi",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-tkp-001-c",
+        "label": "Menyuruh warga mengurus sendiri melalui aplikasi tanpa memberi arahan",
+        "scoreValue": 2
+      },
+      {
+        "id": "opt-tkp-001-d",
+        "label": "Mengalihkan warga ke loket lain tanpa menginformasikan apakah layanan tersebut tersedia",
+        "scoreValue": 3
+      },
+      {
+        "id": "opt-tkp-001-e",
+        "label": "Menunda proses hingga seluruh tugas administrasi internal selesai",
+        "scoreValue": 4
+      }
+    ]
+  },
+  {
+    "id": "tkp-2026-002",
+    "subtest": "TKP",
+    "category": "JEJARING_KERJA",
+    "sourceType": "bank",
+    "stem": "Dalam sebuah program lintas unit, tim Anda membutuhkan data lapangan dari divisi lain yang sedang padat jadwal audit. Tenggat pelaporan tinggal tiga hari lagi. Langkah terbaik yang Anda lakukan adalah...",
+    "explanation": "Jejaring kerja efektif dibangun melalui komunikasi terbuka, penyelarasan prioritas kebutuhan data minimum, dan kesiapan membantu proses pertukaran data.",
+    "options": [
+      {
+        "id": "opt-tkp-002-a",
+        "label": "Menunggu hingga divisi tersebut selesai audit tanpa berkomunikasi",
+        "scoreValue": 4
+      },
+      {
+        "id": "opt-tkp-002-b",
+        "label": "Mengeluhkan keterlambatan data tersebut kepada pimpinan tanpa mencari solusi bersama",
+        "scoreValue": 3
+      },
+      {
+        "id": "opt-tkp-002-c",
+        "label": "Berkoordinasi secara terbuka dengan ketua tim divisi terkait untuk menyepakati prioritas data minimum yang paling mendesak dan membantu format pengirimannya",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-tkp-002-d",
+        "label": "Mengisi perkiraan angka sementara agar laporan tetap terkirim tepat waktu",
+        "scoreValue": 1
+      },
+      {
+        "id": "opt-tkp-002-e",
+        "label": "Membatalkan bagian analisis yang membutuhkan data dari divisi tersebut",
+        "scoreValue": 2
+      }
+    ]
+  },
+  {
+    "id": "tkp-2026-003",
+    "subtest": "TKP",
+    "category": "SOSIAL_BUDAYA",
+    "sourceType": "bank",
+    "stem": "Anda ditugaskan ke wilayah kerja baru dengan tradisi musyawarah dan tata krama lokal yang kental. Pada minggu pertama, beberapa usulan kerja Anda kurang mendapat respons karena disampaikan terlalu terburu-buru tanpa menyesuaikan adat setempat. Sikap Anda adalah...",
+    "explanation": "Kepekaan sosial budaya menuntut penyesuaian cara berkomunikasi dan pelibatan pemangku kepentingan lokal secara santun selaras aturan yang berlaku.",
+    "options": [
+      {
+        "id": "opt-tkp-003-a",
+        "label": "Memaksakan metode kerja lama karena merasa prosedur resmi sudah baku",
+        "scoreValue": 2
+      },
+      {
+        "id": "opt-tkp-003-b",
+        "label": "Mempelajari norma dan kebiasaan komunikasi masyarakat setempat, melibatkan tokoh/perwakilan warga secara santun, lalu menyelaraskan pendekatan kerja tanpa melanggar aturan",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-tkp-003-c",
+        "label": "Menarik diri dari interaksi sosial di luar jam kantor",
+        "scoreValue": 4
+      },
+      {
+        "id": "opt-tkp-003-d",
+        "label": "Menilai kebiasaan setempat menghambat efisiensi kerja",
+        "scoreValue": 1
+      },
+      {
+        "id": "opt-tkp-003-e",
+        "label": "Meminta pindah tugas ke daerah yang budaya kerjanya sama persis",
+        "scoreValue": 3
+      }
+    ]
+  },
+  {
+    "id": "tkp-2026-004",
+    "subtest": "TKP",
+    "category": "ADAPTASI_TIK",
+    "sourceType": "bank",
+    "stem": "Instansi Anda baru menerapkan sistem manajemen dokumen digital dan tanda tangan elektronik untuk menggantikan arsip kertas. Beberapa rekan senior mengalami kendala saat mengunggah file dan mengatur alur persetujuan. Tindakan Anda adalah...",
+    "explanation": "Adaptasi TIK mencakup kemampuan menggunakan perangkat digital sekaligus membantu lingkungan kerja bertransisi secara praktis dan suportif.",
+    "options": [
+      {
+        "id": "opt-tkp-004-a",
+        "label": "Membiarkan mereka belajar sendiri karena panduan sudah tersedia di portal",
+        "scoreValue": 3
+      },
+      {
+        "id": "opt-tkp-004-b",
+        "label": "Mengambil alih seluruh pekerjaan mereka agar tidak terjadi kesalahan sistem",
+        "scoreValue": 4
+      },
+      {
+        "id": "opt-tkp-004-c",
+        "label": "Membantu mendampingi langkah demi langkah secara sabar dan membuat catatan ringkas alur penggunaan sistem agar tim cepat beradaptasi",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-tkp-004-d",
+        "label": "Mengusulkan agar berkas kertas tetap digunakan secara paralel selamanya",
+        "scoreValue": 2
+      },
+      {
+        "id": "opt-tkp-004-e",
+        "label": "Mengkritik lambatnya adaptasi rekan kerja di grup diskusi unit",
+        "scoreValue": 1
+      }
+    ]
+  },
+  {
+    "id": "tkp-2026-005",
+    "subtest": "TKP",
+    "category": "PROFESIONALISME",
+    "sourceType": "bank",
+    "stem": "Menjelang batas waktu pengiriman laporan bulanan, Anda menemukan kekeliruan perhitungan pada lampiran data yang sudah sempat Anda susun. Jika diperbaiki, Anda perlu bekerja lembur tambahan dua jam. Sikap profesional Anda adalah...",
+    "explanation": "Profesionalisme tampak pada tanggung jawab menjaga akurasi hasil kerja dan keterbukaan berkomunikasi mengenai penyesuaian waktu penyelesaian.",
+    "options": [
+      {
+        "id": "opt-tkp-005-a",
+        "label": "Membiarkan kekeliruan kecil tersebut karena jarang diperiksa detail",
+        "scoreValue": 1
+      },
+      {
+        "id": "opt-tkp-005-b",
+        "label": "Melaporkan kendala waktu dan segera melakukan koreksi data secara akurat sebelum laporan diserahkan",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-tkp-005-c",
+        "label": "Menyerahkan laporan apa adanya lalu mengirim revisi jika ada yang komplain",
+        "scoreValue": 3
+      },
+      {
+        "id": "opt-tkp-005-d",
+        "label": "Memindahkan tanggung jawab koreksi kepada rekan kerja lain",
+        "scoreValue": 2
+      },
+      {
+        "id": "opt-tkp-005-e",
+        "label": "Menunda pengiriman laporan tanpa pemberitahuan yang jelas",
+        "scoreValue": 4
+      }
+    ]
+  },
+  {
+    "id": "tkp-2026-006",
+    "subtest": "TKP",
+    "category": "ANTI_RADIKALISME",
+    "sourceType": "bank",
+    "stem": "Di lingkungan kerja maupun komunitas sekitar, muncul diskusi yang mulai menyudutkan kelompok tertentu berdasarkan perbedaan keyakinan dan mendorong sikap intoleran terhadap perbedaan pandangan. Langkah yang paling tepat Anda lakukan adalah...",
+    "explanation": "Sikap anti radikalisme diwujudkan dengan menolak intoleransi, diskriminasi, dan pemaksaan kehendak secara bijak serta mendorong dialog yang sehat.",
+    "options": [
+      {
+        "id": "opt-tkp-006-a",
+        "label": "Ikut memanaskan suasana agar perdebatan segera memuncak",
+        "scoreValue": 1
+      },
+      {
+        "id": "opt-tkp-006-b",
+        "label": "Bersikap acuh tak acuh karena merasa bukan urusan pribadi",
+        "scoreValue": 4
+      },
+      {
+        "id": "opt-tkp-006-c",
+        "label": "Menegaskan secara santun pentingnya saling menghargai perbedaan, menolak segala bentuk diskriminasi maupun pemaksaan kehendak, serta mendorong dialog yang konstruktif",
+        "scoreValue": 5
+      },
+      {
+        "id": "opt-tkp-006-d",
+        "label": "Membentuk kelompok tandingan yang eksklusif untuk melawan kelompok tersebut",
+        "scoreValue": 3
+      },
+      {
+        "id": "opt-tkp-006-e",
+        "label": "Menyebarkan ulang potongan percakapan tersebut ke grup lain untuk mencari dukungan",
+        "scoreValue": 2
+      }
+    ]
+  }
+]
