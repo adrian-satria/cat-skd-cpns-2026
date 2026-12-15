@@ -57,20 +57,32 @@ export function selectQuestionsForSubtest(
 ): QuestionItem[] {
   if (pool.length === 0 || quota <= 0) return [];
 
+  // Log warning if pool is smaller than quota
+  if (pool.length < quota) {
+    console.warn(
+      `⚠️ Question bank insufficient: ${pool.length} available, ${quota} needed. ` +
+      `Some questions will be repeated or skipped.`
+    );
+  }
+
+  // Prioritize questions never or least frequently seen
   const prioritized = shuffleArray(pool).sort((a, b) => {
     const sa = seenCounts[a.id] ?? 0;
     const sb = seenCounts[b.id] ?? 0;
     return sa - sb;
   });
 
-  const picked: QuestionItem[] = [];
-  while (picked.length < quota) {
-    const needed = quota - picked.length;
-    const slice = prioritized.slice(0, Math.min(prioritized.length, needed));
-    picked.push(...shuffleArray(slice));
+  // Select unique questions only, up to pool size
+  const selected = prioritized.slice(0, Math.min(pool.length, quota));
+
+  // If pool is smaller than quota, warn but return what we have
+  if (selected.length < quota) {
+    console.warn(
+      `Only ${selected.length} unique questions selected instead of ${quota}`
+    );
   }
 
-  return shuffleArray(picked).slice(0, quota);
+  return shuffleArray(selected);
 }
 
 export function buildExamSession(params: {
@@ -115,6 +127,7 @@ export function buildExamSession(params: {
       };
     });
 
+    // Store scoreMap and explanation for server-side evaluation (not sent to client)
     return {
       index: idx,
       questionId: q.id,
@@ -124,8 +137,8 @@ export function buildExamSession(params: {
       stem: q.stem,
       svgSpec: q.svgSpec ?? null,
       options: clientOptions,
-      scoreMap,
-      explanation: q.explanation,
+      scoreMap, // Kept for server-side evaluation
+      explanation: q.explanation, // Kept for server-side evaluation
     };
   });
 

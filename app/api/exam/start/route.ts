@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { buildExamSession } from "@/lib/exam-engine";
 import { getBankBySubtest } from "@/lib/question-service";
+import { storeExamSession } from "@/lib/session-store";
 import { ExamMode, ParticipantCategory } from "@/types/exam";
 
 export async function POST(req: NextRequest) {
@@ -29,7 +30,26 @@ export async function POST(req: NextRequest) {
       isBlindVisual,
     });
 
-    return NextResponse.json({ session });
+    // Store complete session server-side (includes scoreMap and explanation)
+    storeExamSession(session);
+
+    // Send sanitized session to client (without scoreMap and explanation)
+    const sanitizedSession = {
+      ...session,
+      questions: session.questions.map((q) => ({
+        index: q.index,
+        questionId: q.questionId,
+        subtest: q.subtest,
+        category: q.category,
+        sourceType: q.sourceType,
+        stem: q.stem,
+        svgSpec: q.svgSpec,
+        options: q.options,
+        // scoreMap and explanation NOT sent to client
+      })),
+    };
+
+    return NextResponse.json({ session: sanitizedSession });
   } catch (err) {
     console.error("Error starting exam session:", err);
     return NextResponse.json(

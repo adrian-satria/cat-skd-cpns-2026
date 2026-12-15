@@ -57,8 +57,8 @@ export interface ExamQuestionSnapshot {
   stem: string;
   svgSpec?: SvgSpec | null;
   options: ClientOption[];
-  scoreMap: Record<string, number>;
-  explanation: string;
+  scoreMap?: Record<string, number>; // Optional: only on server, not sent to client
+  explanation?: string; // Optional: only on server, not sent to client
 }
 
 export interface ExamSessionData {
