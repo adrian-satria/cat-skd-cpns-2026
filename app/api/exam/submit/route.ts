@@ -1,25 +1,39 @@
 import { NextRequest, NextResponse } from "next/server";
 import { evaluateExamSession } from "@/lib/exam-engine";
-import { ExamSessionData } from "@/types/exam";
+import { retrieveExamSession, deleteExamSession } from "@/lib/session-store";
 
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
-    const session = body.session as ExamSessionData | undefined;
+    const sessionId = body.sessionId as string | undefined;
     const answers = (body.answers ?? {}) as Record<string, string>;
     const sportsLowestTotalScore =
       typeof body.sportsLowestTotalScore === "number"
         ? body.sportsLowestTotalScore
         : undefined;
 
-    if (!session || !Array.isArray(session.questions)) {
+    if (!sessionId || typeof sessionId !== "string") {
       return NextResponse.json(
-        { error: "Data sesi ujian tidak valid." },
+        { error: "Session ID tidak valid." },
         { status: 400 }
       );
     }
 
+    // Retrieve session from server storage (not from client)
+    const session = retrieveExamSession(sessionId);
+    if (!session) {
+      return NextResponse.json(
+        { error: "Sesi ujian tidak ditemukan atau telah expired." },
+        { status: 404 }
+      );
+    }
+
+    // Evaluate using complete server-side session (with correct answers)
     const evaluation = evaluateExamSession(session, answers, sportsLowestTotalScore);
+
+    // Clean up session after evaluation
+    deleteExamSession(sessionId);
+
     return NextResponse.json({ evaluation });
   } catch (err) {
     console.error("Error evaluating exam session:", err);
