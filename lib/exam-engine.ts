@@ -170,7 +170,7 @@ export function evaluateExamSession(
     const chosenId = answers[q.questionId];
     if (!chosenId) continue;
     acc[q.subtest].answered += 1;
-    const val = q.scoreMap[chosenId] ?? 0;
+    const val = q.scoreMap?.[chosenId] ?? 0;
     acc[q.subtest].score += val;
     if (q.subtest !== "TKP" && val === 5) {
       acc[q.subtest].correct += 1;
