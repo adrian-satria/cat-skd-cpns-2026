@@ -474,10 +474,10 @@ export default function HomePage() {
           <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
             <h3 className="text-lg font-semibold text-slate-900">Pembahasan Soal</h3>
             <div className="mt-4 space-y-4">
-              {session.questions.map((q, idx) => {
+              {session?.questions.map((q, idx) => {
                 const chosenId = answers[q.questionId];
-                const chosenScore = chosenId ? q.scoreMap[chosenId] ?? 0 : 0;
-                const bestScore = Math.max(...Object.values(q.scoreMap));
+                const chosenScore = chosenId && q.scoreMap ? q.scoreMap[chosenId] ?? 0 : 0;
+                const bestScore = q.scoreMap ? Math.max(...Object.values(q.scoreMap)) : 0;
                 return (
                   <div
                     key={q.questionId}
@@ -492,9 +492,11 @@ export default function HomePage() {
                       </span>
                     </div>
                     <p className="mt-2 text-sm text-slate-800">{q.stem}</p>
-                    <p className="mt-2 rounded bg-blue-50/70 p-3 text-xs leading-relaxed text-slate-700">
-                      <strong className="text-slate-900">Pembahasan:</strong> {q.explanation}
-                    </p>
+                    {q.explanation && (
+                      <p className="mt-2 rounded bg-blue-50/70 p-3 text-xs leading-relaxed text-slate-700">
+                        <strong className="text-slate-900">Pembahasan:</strong> {q.explanation}
+                      </p>
+                    )}
                   </div>
                 );
               })}
